@@ -106,7 +106,7 @@ export const works = {
   capsuleLogos: ['wildberries', 'ozon', 'yandexmarket', 'avito'],
   // how many works are shown before «Показать все»; omit to show all
   initial: 8,
-  text: 'Нажмите на любую карточку и представьте на её месте свой товар. Сделаем так же под вашу нишу и маркетплейс.',
+  text: 'Делаем главный слайд, который поднимает CTR в выдаче, и воронку слайдов в едином стиле для Wildberries, Ozon, Яндекс Маркета и Авито.',
   items: [
     { file: 'naushniki', name: 'Наушники' },
     { file: 'toster', name: 'Тостер' },
