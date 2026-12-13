@@ -84,12 +84,12 @@ export const features = {
   accent: 'продают товар', // part of the title shown in the main-accent gradient
   text: 'Делаем дизайн карточек так, чтобы покупатель за секунду понял, что это за товар, чем он лучше и почему стоит купить.',
   items: [
-    { icon: 'eye', color: '#ff7a1a', title: 'Видно в выдаче', text: 'Товар крупно и читается даже в превью.' },
-    { icon: 'circle', color: '#2dd4bf', title: 'Воронка слайдов', text: 'Каждый слайд отвечает на вопрос покупателя.' },
-    { icon: 'palette', color: '#ffb36b', title: 'В стиле бренда', text: 'Ваши цвета и единый стиль всех товаров.' },
-    { icon: 'pen', color: '#5eead4', title: 'Тексты на слайдах', text: 'Сократим характеристики до понятных выгод.' },
-    { icon: 'chats', color: '#f2600c', title: 'Под все площадки', text: 'Wildberries, Ozon, Яндекс Маркет и Авито.' },
-    { icon: 'file', color: '#14b8a6', title: 'Готовые файлы', text: 'Сразу загружаете в кабинет продавца.' },
+    { icon: 'eye', color: '#0077ff', title: 'Видно в выдаче', text: 'Товар крупно и читается даже в превью.' },
+    { icon: 'circle', color: '#ff385c', title: 'Воронка слайдов', text: 'Каждый слайд отвечает на вопрос покупателя.' },
+    { icon: 'palette', color: '#a855f7', title: 'В стиле бренда', text: 'Ваши цвета и единый стиль всех товаров.' },
+    { icon: 'pen', color: '#22d3ee', title: 'Тексты на слайдах', text: 'Сократим характеристики до понятных выгод.' },
+    { icon: 'chats', color: '#a3e635', title: 'Под все площадки', text: 'Wildberries, Ozon, Яндекс Маркет и Авито.' },
+    { icon: 'file', color: '#fb7a1c', title: 'Готовые файлы', text: 'Сразу загружаете в кабинет продавца.' },
   ],
 };
 
@@ -102,6 +102,8 @@ export const works = {
   showcase: 'grid',
   // portfolio tile shape: 'circle' for avatars, 'square' for layouts, 'portrait' (4:5) for creatives, 'card' (3:4) for product cards
   shape: 'card',
+  // marketplace logos in the hero capsule instead of sliding works (public/logos/*.svg)
+  capsuleLogos: ['wildberries', 'ozon', 'yandexmarket', 'avito'],
   // how many works are shown before «Показать все»; omit to show all
   initial: 8,
   text: 'Нажмите на любую карточку и представьте на её месте свой товар. Сделаем так же под вашу нишу и маркетплейс.',
