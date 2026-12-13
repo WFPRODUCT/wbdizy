@@ -33,8 +33,7 @@ export const copy = {
   cta: 'Заказать карточки',
   ctaSame: 'Хочу такие же',
   ctaSimilar: 'Заказать похожую карточку',
-  // logos: marketplaces shown as overlapping circles instead of the stars (public/logos/*.svg)
-  proof: { count: 632, label: 'карточки сделано', aria: 'Сделано больше 632 карточек товара — смотреть работы', logos: ['wildberries', 'ozon', 'yandexmarket'] },
+  proof: { count: 632, label: 'карточки сделано', aria: 'Сделано больше 632 карточек товара — смотреть работы' },
   heroAlt: 'Пример карточки товара',
   // portfolio alts rotate through these so the pictures do not repeat one phrase; {name} is the work name
   workAlts: ['Карточка товара «{name}»', 'Инфографика для маркетплейса «{name}»', 'Дизайн карточки товара «{name}»', 'Карточка для маркетплейса «{name}»', 'Инфографика товара «{name}»'],
